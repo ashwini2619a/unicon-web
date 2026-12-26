@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashwini2619a.github.io/unicon-web/sitemap.xml
